@@ -14,17 +14,17 @@ navorder: 2
 
 <div class="bigspacer"></div>
 
-* co-first authors, † co-corresponding authors, <ins>underline</ins> denotes trainee under my supervision
+* co-first authors, † co-corresponding authors
 
 ### 2027<br>
-- <ins>Lihe Liu</ins>, <ins>Yutong Pan</ins>, Paul H. Acosta, Xiaoxi Pan, Yinyin Yuan†, **Lulu Shang**†. "Prototype-driven fusion of pathology and spatial transcriptomics for interpretable multiple instance learning." In International Conference on Learning Representations (ICLR), 2027. [link](https://openreview.net/pdf?id=B5VdkrAUP4)
+- Lihe Liu, Yutong Pan, Paul H. Acosta, Xiaoxi Pan, Yinyin Yuan†, **Lulu Shang**†. "Prototype-driven fusion of pathology and spatial transcriptomics for interpretable multiple instance learning." In International Conference on Learning Representations (ICLR), 2027. [link](https://openreview.net/pdf?id=B5VdkrAUP4)
 
 
 ### 2026<br>
 - Yu Wu, Xiaoyun Ding, Jiaxing Li, Yueheng Xing, Babette Franke, Gabrielle R Brown, Victoria Rodriguez, Emily Ricco, Ping Kang, Tokcan Esmanur, Juan A Oses-Prieto, Taotao Tan, **Lulu Shang**, Alma L Burlingame, Daniel C Kraushaar, Ruth M Stassart, Matthew N Rasband. Defining the Early Response of Oligodendrocyte-Lineage Cells to Traumatic CNS Axonal Injury. *Journal of Neuroscience* 46, no. 38 (2026): e0969262026.
 - Xiaoyun Ding, Yuki Ogawa, Victoria L Palfini, Wei Zhang, Andrew P Anderson, Lucia Gancedo-López, Zian Liao, <ins>Zihan Yang</ins>, ..., **Lulu Shang**, Pengfei Liu, Jiaxing Li, Yudong Gao, Matthew N Rasband. Paralemmin 2 is a shared, alternatively-spliced regulator of axon initial segments and paranodal junctions in oligodendrocytes. bioRxiv.
 - Xin Li, Xiaofei Dong, Zhenke Duan, **Lulu shang**, Xiao Wang, Xinyuan Song, Hanwen Ning, Guanyu Hu. BaySC: Uncovering Tissue Architecture in Spatial Multi-Omics via Probabilistic Spatial Clustering. arXiv.
-- <ins>Yuchen Zhang</ins>, Chunru lin, Liuqing Yang, Yuying Xie, Yu Shen, **Lulu shang**. "MELON: Multimodal Learning Framework for Spatial Multimodal Omics Data Integration." (ICML 2026 AI for Science Workshop) [link](https://openreview.net/pdf?id=gAMmsl8yOs).
+- Yuchen Zhang, Chunru lin, Liuqing Yang, Yuying Xie, Yu Shen, **Lulu shang**. "MELON: Multimodal Learning Framework for Spatial Multimodal Omics Data Integration." (ICML 2026 AI for Science Workshop) [link](https://openreview.net/pdf?id=gAMmsl8yOs).
 - Cho, Kyung Serk, Yunhe Liu, Guangsheng Pei, Jianfeng Chen, Yibo Dai, Yang Liu, Tieling Zhou, … **Lulu Shang**, … et al. “Pan-cancer spatial atlas of tertiary lymphoid structures.” *Science* 392, no. 6801 (2026): eadz2742.
 - Luo Lan, **Lulu shang**, Jaclyn M. Goodrich, Karen E. Peterson, and Peter XK Song. "Bridging the gap: Enhancing the generalizability of epigenetic clocks through transfer learning." The Annals of Applied Statistics 20, no. 1 (2026): 68-89.
 
