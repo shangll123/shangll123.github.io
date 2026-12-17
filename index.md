@@ -60,19 +60,6 @@ non-parametric models, dimension reduction, data integration, statistical comput
 - CPRIT Individual Investigator Research Award (PI), $1,048,567, 2027-2030 (Cancer Prevention and Research Institute of Texas)
 - Institutional Research Grant (PI), $75k direct cost, 2025-2027
 
-
-<hr/>
-
-**Selected Awards**
-- IMS New Researcher Travel Grant Award, Institute of Mathematical Statistics, 2024
-- ProQuest Distinguished Dissertation Awards, Rackham Graduate School, University of Michigan, 2024 (Awarded to top 10 Ph.D. dissertations among 800+ applicants, the first recipient in the Department of Biostatistics since 2007)
-- Charles J. Epstein Trainee Awards, Predoctoral semifinalist, American Society of Human Genetics, 2022
-- Reviewer’s Choice Poster Award, American Society of Human Genetics, 2021
-- Excellence in Research Award Honorable Mention, Department of Biostatistics, University of Michigan, 2020
-- Most Interesting Methodological Advancement Poster Award, MIDAS Annual Symposium, University of Michigan, 2019
-
-<br />
-
 <hr/>
 
 <div class="row">
