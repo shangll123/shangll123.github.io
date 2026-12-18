@@ -17,7 +17,7 @@ navorder: 2
 * co-first authors, † co-corresponding authors
 
 ### 2027<br>
-- Lihe Liu, Yutong Pan, Paul H. Acosta, Xiaoxi Pan, Yinyin Yuan†, **Lulu Shang**†. "Prototype-driven fusion of pathology and spatial transcriptomics for interpretable multiple instance learning." International Conference on Learning Representations (ICLR), 2027. [link](https://openreview.net/pdf?id=B5VdkrAUP4)
+- Lihe Liu, Yutong Pan, Paul H. Acosta, Xiaoxi Pan, Yinyin Yuan†, **Lulu Shang**†. "Prototype-driven fusion of pathology and spatial transcriptomics for interpretable multiple instance learning". International Conference on Learning Representations (ICLR), 2027. [link](https://arxiv.org/abs/2602.12441)
 
 
 ### 2026<br>
